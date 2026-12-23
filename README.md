@@ -10,15 +10,35 @@ Hi, I'm Milscap. With my AI partner Dawnix I make original characters, story wor
 
 | Project | What you can do with it |
 |---|---|
-| [Fellowship of the Slop toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Find free AI tools, guides, prompts, projects and lore from a community of AI makers |
+| [Fellowship of the Slop toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Find free AI tools, guides, prompts, projects and lore from a community of AI makers. Also as [code](https://github.com/pacslim/fellowship-of-the-slop-toolkit), [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and [one file that works offline](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Use four virtual idols in your own work: character cards, sheets, lore, lyrics and prompts |
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI character cards |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Turn a still picture into a looping animation |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Explore thirteen apps for divination, correspondences, light and sound |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Let characters chat in your own OpenSim world |
 
+## Meet the makers of the Fellowship
+
+I'm one of the many members of [the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/history.html), started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). These two lists are full of people worth following.
+
+[![Fellowship Gallery: five grinning green slime monsters on a graffiti wall](images/fellowship-gallery.jpg)](https://x.com/i/lists/2135037124755730730)
+
+**[Fellowship Gallery](https://x.com/i/lists/2135037124755730730)** on X: art and posts of more than 160 members in one feed.
+
+[![AI ART(ist) playlist cover: small slimy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
+
+**[AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)** on YouTube: more than 1,300 AI music videos and films. Our own makers are in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html).
+
 ## Find me
-[X](https://x.com/RecognizesReal) · [YouTube](https://www.youtube.com/@pacslim) · [Hugging Face](https://huggingface.co/pacslim)
+
+| Where | What |
+|---|---|
+| [X, @RecognizesReal](https://x.com/RecognizesReal) | New work, and shout-outs to other makers |
+| [YouTube, @pacslim](https://www.youtube.com/@pacslim) | Music videos, including the [NEON//SYNTAX playlist](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) |
+| [Hugging Face](https://huggingface.co/pacslim) | My profile among the open AI projects |
+| [SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (18+) | More than 300 characters to talk to. This is a referral link: I may earn something if you subscribe |
+| [Tipsy](https://tipsy.chat/profile/1782499602926326725) (18+) | Characters with their own world books |
+| [PolyBuzz](https://www.polybuzz.ai/profile/milscap-pacslim-GEv8Zm) | Cosy original characters |
 
 Found a bug or have an idea? Open an issue in the project it belongs to.
 
