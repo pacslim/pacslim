@@ -36,7 +36,7 @@ I'm one of the many members of [the Fellowship of the Slop](https://pacslim.gith
 
 [![AI ART(ist) playlist cover: small slimy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
 
-**[AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)** on YouTube: more than 1,300 AI music videos and films. Our own makers are in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html).
+**[AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)** on YouTube: more than 1,000 AI music videos and films by lots of makers. Our own makers are in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html).
 
 ## Find me
 
