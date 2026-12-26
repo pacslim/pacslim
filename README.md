@@ -43,7 +43,7 @@ I'm one of the many members of [the Fellowship of the Slop](https://pacslim.gith
 | Where | What |
 |---|---|
 | [X, @RecognizesReal](https://x.com/RecognizesReal) | New work, and shout-outs to other makers |
-| [YouTube, @pacslim](https://www.youtube.com/@pacslim) | Music videos, including the [NEON//SYNTAX playlist](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) |
+| [YouTube, @pacslim](https://www.youtube.com/@pacslim) | Our [own playlist](https://www.youtube.com/playlist?list=PLbHrvOLfeg9Y) with songs, characters and two restored intros of old games, and the [NEON//SYNTAX playlist](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) |
 | [Hugging Face](https://huggingface.co/pacslim) | My profile among the open AI projects |
 | [SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (18+) | More than 300 characters to talk to. This is a referral link: I may earn something if you subscribe |
 | [Tipsy](https://tipsy.chat/profile/1782499602926326725) (18+) | Characters with their own world books |
